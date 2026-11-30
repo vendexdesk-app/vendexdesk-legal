@@ -22,7 +22,6 @@
 <li>Optional reference photos you capture or pick, stored as local copies without location metadata.</li>
 <li>A local one-tap guest session identifier so the app can return you to your records.</li>
 <li>Chip balance, starter grant state, and Apple StoreKit transaction identifiers after a purchase is verified.</li>
-<li>If you allow tracking, the advertising identifier (IDFA) and which main area you last opened (Records, Review, or Chip Wallet).</li>
 <li>If you allow notifications, a device push token so Vendex can register for remote alerts on this installation.</li>
 </ul>
 
@@ -33,9 +32,8 @@
 <ul>
 <li>Camera is requested only after you tap Take Photo on a pull. Photos are optional and stay on this device.</li>
 <li>Choosing existing photos uses the system Photo Picker. Vendex does not request full photo-library access and does not write to your photo library.</li>
-<li>App Tracking Transparency is requested after you reach the main tabs. If you allow it, Vendex reads the advertising identifier to measure use of Records (pulls and bin checks), Review (exports), and the Chip Wallet. Pull photos are not used for advertising.</li>
-<li>Notification permission is requested after the tracking prompt (or immediately if tracking was already decided). If you allow it, Vendex registers for remote notifications and stores the device token locally.</li>
-<li>Vendex does not request location, microphone, or contacts.</li>
+<li>Notification permission is requested after you reach the main tabs. If you allow it, Vendex registers for remote notifications and stores the device token locally.</li>
+<li>Vendex does not request App Tracking Transparency, does not read the advertising identifier, and does not request location, microphone, or contacts.</li>
 </ul>
 
 <h2>Purchases</h2>
@@ -48,7 +46,7 @@
 <p>Sample machines and pulls shipped with the app are local demonstration content. They are not a live networked service and are not shared with other users.</p>
 
 <h2>Retention and deletion</h2>
-<p>You can archive or permanently delete records, reset sample data, or Delete Account in Settings. Those actions remove the matching local records and media files on this installation. Delete Account also clears any stored IDFA, push token, and tab-feature notes. Spent or unused chips cannot be recovered after Delete Account.</p>
+<p>You can archive or permanently delete records, reset sample data, or Delete Account in Settings. Those actions remove the matching local records and media files on this installation. Delete Account also clears any stored push token and leftover identifiers from older installs. Spent or unused chips cannot be recovered after Delete Account.</p>
 
 <h2>Contact</h2>
 <p>Use in-app Support. Email: 910818179@qq.com</p>
